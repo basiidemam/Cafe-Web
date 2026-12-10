@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIDRAT CAFÉ — Premium Café, Bar &amp; Live Music</title>
+<meta name="description" content="SIDRAT CAFÉ — a premium café, bar and multi-cuisine dining destination with signature drinks and live music. Open every day, 11 AM – 1 AM. Reserve your table today.">
+<meta name="theme-color" content="#0E0E0E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SIDRAT CAFÉ — Where Great Food Meets Good Music">
+<meta property="og:description" content="Premium café, bar &amp; live entertainment. Signature drinks, multi-cuisine dining and unforgettable music nights.">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<script>
+/* Apply saved theme/lang before first paint (no flash) */
+(function(){try{
+  var th=localStorage.getItem("sidrat-theme")||"dark";
+  document.documentElement.setAttribute("data-theme",th==="light"?"light":"dark");
+  document.documentElement.lang=localStorage.getItem("sidrat-lang")==="hi"?"hi":"en";
+  document.documentElement.className="js";
+}catch(e){document.documentElement.className="js";}})();
+</script>
+<style>
+:root{
+  --bg:#0E0E0E; --bg2:#171513; --card:#1C1A17; --text:#F4EBDD; --muted:#B8B0A3;
+  --gold:#D9A441; --gold-text:#D9A441; --on-gold:#1a1408; --red:#7B2424;
+  --line:rgba(244,235,221,.12); --glass:rgba(28,26,23,.62); --shadow:0 18px 50px rgba(0,0,0,.45);
+  --nav-solid:rgba(14,14,14,.82); --hero-a:rgba(123,36,36,.55); --hero-b:rgba(217,164,65,.28);
+  --font-head:"Playfair Display","Noto Sans Devanagari",Georgia,"Times New Roman",serif;
+  --font-body:Inter,"Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI","Nirmala UI",Roboto,Arial,sans-serif;
+  --r:22px; --maxw:1180px;
+}
+[data-theme="light"]{
+  --bg:#FBF7F0; --bg2:#F3EBDC; --card:#FFFFFF; --text:#2A2622; --muted:#6A6256;
+  --gold:#C99534; --gold-text:#8A5F0E; --on-gold:#1a1408; --red:#7B2424;
+  --line:rgba(42,38,34,.14); --glass:rgba(255,255,255,.72); --shadow:0 16px 40px rgba(90,64,20,.14);
+  --nav-solid:rgba(251,247,240,.88); --hero-a:rgba(123,36,36,.22); --hero-b:rgba(217,164,65,.38);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.65;font-size:16px;overflow-x:hidden;transition:background .4s,color .4s}
+body.no-scroll{overflow:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+ul{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:8px;background:var(--gold);color:var(--on-gold);padding:10px 16px;border-radius:999px;z-index:200}
+.skip:focus{left:12px}
+.icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+html[lang="hi"] *{letter-spacing:normal!important}
+html[lang="hi"] body{line-height:1.8}
+html[lang="hi"] h1,html[lang="hi"] h2,html[lang="hi"] h3,html[lang="hi"] h4{line-height:1.35!important}
+
+/* Layout */
+.wrap{width:min(var(--maxw),100% - 40px);margin-inline:auto}
+section{position:relative;padding:clamp(70px,10vw,120px) 0;scroll-margin-top:70px}
+.alt{background:var(--bg2)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-text);margin-bottom:16px}
+h1,h2,h3,h4{font-family:var(--font-head);font-weight:600;line-height:1.15}
+.sec-head{text-align:center;max-width:680px;margin:0 auto clamp(36px,6vw,64px)}
+.sec-head h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--gold);margin:18px 0}
+.orn::before,.orn::after{content:"";width:54px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn::after{transform:scaleX(-1)}
+.orn i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 28px;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:.95rem;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,color .25s,border-color .25s;white-space:nowrap}
+.btn-gold{background:linear-gradient(135deg,#E8BB5E,var(--gold) 55%,#B88226);color:var(--on-gold);box-shadow:0 8px 24px rgba(217,164,65,.28)}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(217,164,65,.42)}
+.btn-ghost{border-color:var(--gold);color:var(--gold-text);background:transparent}
+.btn-ghost:hover{background:var(--gold);color:var(--on-gold);transform:translateY(-2px)}
+.btn-sm{min-height:40px;padding:8px 20px;font-size:.88rem}
+
+/* Logo */
+.logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-family:var(--font-head)}
+.logo b{font-size:1.65rem;font-weight:700;letter-spacing:.34em;margin-right:-.34em;background:linear-gradient(180deg,#F6DDA0,var(--gold) 55%,#A9751C);-webkit-background-clip:text;background-clip:text;color:transparent}
+[data-theme="light"] .logo b{background:linear-gradient(180deg,#C99534,#8A5F0E);-webkit-background-clip:text;background-clip:text}
+.logo small{display:flex;align-items:center;gap:8px;margin-top:5px;font-family:var(--font-body);font-size:.58rem;font-weight:500;letter-spacing:.7em;margin-right:-.7em;color:var(--muted)}
+.logo small::before,.logo small::after{content:"";width:16px;height:1px;background:var(--gold)}
+.logo.big b{font-size:2.3rem}
+
+/* Nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:background .35s,backdrop-filter .35s,box-shadow .35s}
+.nav.solid{background:var(--nav-solid);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:76px}
+.nav-links{display:flex;gap:clamp(18px,2.4vw,36px)}
+.nav-links a{font-size:.92rem;font-weight:500;position:relative;padding:6px 0;color:var(--text);opacity:.85;transition:opacity .2s,color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav-links a:hover,.nav-links a.active{opacity:1;color:var(--gold-text)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--glass)}
+.seg button{border:0;background:transparent;cursor:pointer;padding:5px 11px;border-radius:999px;font-size:.8rem;font-weight:600;color:var(--muted);min-height:32px;transition:background .25s,color .25s}
+.seg button[aria-pressed="true"]{background:var(--gold);color:var(--on-gold)}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--glass);cursor:pointer;display:grid;place-items:center;color:var(--gold-text);transition:transform .25s,border-color .25s}
+.icon-btn:hover{border-color:var(--gold);transform:rotate(12deg)}
+.icon-btn .sun{display:none}
+[data-theme="light"] .icon-btn .sun{display:block}
+[data-theme="light"] .icon-btn .moon{display:none}
+.burger{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--glass);cursor:pointer;position:relative}
+.burger span{position:absolute;left:13px;right:13px;height:2px;background:var(--text);border-radius:2px;transition:transform .35s,opacity .25s,top .35s}
+.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
+.burger[aria-expanded="true"] span:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:21px;transform:rotate(-45deg)}
+.mpanel{position:fixed;inset:0;z-index:90;background:radial-gradient(circle at 80% 10%,rgba(217,164,65,.18),transparent 55%),var(--bg);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:90px 24px 40px;visibility:hidden;opacity:0;transform:translateY(-14px);transition:opacity .4s,transform .4s,visibility 0s .4s}
+.mpanel.open{visibility:visible;opacity:1;transform:none;transition:opacity .4s,transform .4s}
+.mpanel a.ml{font-family:var(--font-head);font-size:1.9rem;padding:8px 20px;opacity:0;transform:translateY(14px);transition:opacity .4s,transform .4s,color .2s}
+.mpanel a.ml:hover{color:var(--gold-text)}
+.mpanel.open a.ml{opacity:1;transform:none}
+.mpanel.open a.ml:nth-child(2){transition-delay:.05s}.mpanel.open a.ml:nth-child(3){transition-delay:.1s}.mpanel.open a.ml:nth-child(4){transition-delay:.15s}.mpanel.open a.ml:nth-child(5){transition-delay:.2s}.mpanel.open a.ml:nth-child(6){transition-delay:.25s}
+.mpanel .btn{margin-top:22px}
+@media (max-width:960px){.nav-links,.nav-right .btn{display:none}.burger{display:block}.logo b{font-size:1.4rem}}
+@media (max-width:380px){.seg button{padding:5px 8px}.nav-right{gap:6px}.logo b{font-size:1.2rem;letter-spacing:.26em}.logo small{letter-spacing:.5em}}
+
+/* Hero */
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:130px 0 170px;overflow:hidden;background:var(--bg)}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.9;animation:float 16s ease-in-out infinite}
+.blob.a{width:60vw;height:60vw;max-width:720px;max-height:720px;left:-15%;top:-10%;background:var(--hero-a)}
+.blob.b{width:50vw;height:50vw;max-width:620px;max-height:620px;right:-12%;bottom:-8%;background:var(--hero-b);animation-delay:-6s}
+.blob.c{width:30vw;height:30vw;max-width:360px;max-height:360px;left:45%;top:30%;background:rgba(123,36,36,.35);animation-delay:-10s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(4%,6%) scale(1.1)}}
+.rings{position:absolute;left:50%;top:50%;width:min(1100px,150vw);aspect-ratio:1;transform:translate(-50%,-50%);color:var(--gold);opacity:.16;animation:spin 140s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,var(--bg));pointer-events:none}
+.hero-in{position:relative;z-index:2;max-width:880px}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(2.8rem,9vw,6rem);font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.hero h1 em{font-style:italic;color:var(--gold-text);font-weight:500}
+.tagline{font-family:var(--font-head);font-style:italic;font-size:clamp(1.15rem,2.8vw,1.7rem);max-width:700px;margin:0 auto 18px}
+.hero-sub{color:var(--muted);max-width:560px;margin:0 auto 38px;font-size:1.05rem}
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.scroll-cue{position:absolute;bottom:128px;left:50%;width:1px;height:46px;background:linear-gradient(var(--gold),transparent);z-index:2;animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{opacity:.3;transform:translateX(-50%) scaleY(.6)}50%{opacity:1;transform:translateX(-50%) scaleY(1)}}
+.scroll-cue{transform:translateX(-50%)}
+
+/* Info cards */
+.info{padding:0;margin-top:-90px;z-index:5}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.icard{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--shadow);transition:transform .35s,border-color .35s}
+.icard:hover{transform:translateY(-6px);border-color:var(--gold)}
+.ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;color:var(--gold-text);background:linear-gradient(135deg,rgba(217,164,65,.2),rgba(217,164,65,.04));border:1px solid rgba(217,164,65,.35);margin-bottom:18px;font-size:1.4rem}
+.icard h3{font-size:1.25rem;margin-bottom:8px}
+.icard p{color:var(--muted);margin-bottom:14px;overflow-wrap:anywhere}
+.link{display:inline-flex;align-items:center;gap:8px;color:var(--gold-text);font-weight:600;font-size:.92rem;margin-right:16px}
+.link .icon{transition:transform .25s}.link:hover .icon{transform:translateX(4px)}
+@media (max-width:860px){.info-grid{grid-template-columns:1fr}.info{margin-top:-70px}}
+
+/* Story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.art{aspect-ratio:4/5;border-radius:var(--r);position:relative;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:radial-gradient(circle at 70% 18%,rgba(217,164,65,.55),transparent 40%),radial-gradient(circle at 20% 80%,rgba(123,36,36,.85),transparent 55%),linear-gradient(160deg,#2a1d12,#120d0a)}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.story h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:20px}
+.story p{color:var(--muted);margin-bottom:16px}
+blockquote{margin:26px 0 30px;padding:20px 24px;border-left:3px solid var(--gold);background:linear-gradient(90deg,rgba(217,164,65,.12),transparent);border-radius:0 16px 16px 0;font-family:var(--font-head);font-style:italic;font-size:1.3rem;line-height:1.5}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}.art{aspect-ratio:1/1;max-height:420px;width:100%}}
+
+/* Offer */
+.cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ocard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .4s,box-shadow .4s,border-color .4s}
+.ocard:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:var(--gold)}
+.ovis{height:150px;position:relative;display:grid;place-items:center;color:#F4EBDD;font-size:2.2rem;overflow:hidden}
+.ovis::before{content:"";position:absolute;inset:-20%;background:inherit;transition:transform .8s}
+.ocard:hover .ovis::before{transform:scale(1.18) rotate(4deg)}
+.ovis .icon{position:relative;width:1.6em;height:1.6em;stroke-width:1.3;filter:drop-shadow(0 4px 12px rgba(0,0,0,.4))}
+.v1{background:radial-gradient(circle at 25% 20%,#E8A64A,transparent 55%),linear-gradient(135deg,#7B2424,#2b120d)}
+.v2{background:radial-gradient(circle at 70% 25%,#E6C06A,transparent 50%),linear-gradient(135deg,#8b5a12,#1c1208)}
+.v3{background:radial-gradient(circle at 30% 70%,#a33a3a,transparent 55%),linear-gradient(135deg,#3a1030,#0f0a10)}
+.v4{background:radial-gradient(circle at 75% 70%,#D9A441,transparent 50%),linear-gradient(135deg,#4a2a14,#140e0a)}
+.obody{padding:24px}
+.obody h3{font-size:1.15rem;margin-bottom:8px;letter-spacing:.02em}
+.obody p{color:var(--muted);font-size:.95rem}
+@media (max-width:1020px){.cards4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.cards4{grid-template-columns:1fr}}
+
+/* Menu */
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:transparent;border-radius:999px;padding:9px 22px;cursor:pointer;font-weight:500;font-size:.92rem;min-height:42px;transition:all .25s;color:var(--muted)}
+.tab:hover{border-color:var(--gold);color:var(--text)}
+.tab[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--on-gold)}
+.note{max-width:640px;margin:0 auto 38px;text-align:center;font-size:.85rem;color:var(--muted);border:1px dashed rgba(217,164,65,.5);border-radius:14px;padding:10px 16px}
+.menu-list{display:grid;grid-template-columns:1fr 1fr;gap:10px clamp(30px,6vw,80px)}
+.dish{padding:20px 0;border-bottom:1px solid var(--line);animation:fadeUp .5s both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.dish-top{display:flex;align-items:baseline;gap:10px}
+.dish h4{font-size:1.2rem;font-weight:600}
+.dots{flex:1;border-bottom:2px dotted rgba(217,164,65,.55);transform:translateY(-4px);min-width:20px}
+.price{font-family:var(--font-head);font-weight:600;color:var(--gold-text);font-size:1.15rem;white-space:nowrap}
+.dish p{color:var(--muted);font-size:.93rem;margin-top:4px}
+.tag{display:inline-block;margin-top:8px;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text);opacity:.85}
+.center{text-align:center;margin-top:44px}
+@media (max-width:800px){.menu-list{grid-template-columns:1fr}}
+
+/* Events */
+.ev-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+.ev{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s,border-color .4s}
+.ev:nth-child(n+4){grid-column:span 3}
+.ev:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold)}
+.ev-vis{height:130px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:16px 20px}
+.ev-vis::after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;border:1px solid rgba(255,255,255,.22);box-shadow:0 0 0 18px rgba(255,255,255,.05),0 0 0 40px rgba(255,255,255,.03)}
+.ev-vis .icon{position:relative;z-index:1;width:2em;height:2em;color:#F4EBDD;font-size:1.4rem}
+.e1{background:linear-gradient(135deg,#6a1e5a,#14091c 70%),radial-gradient(circle at 80% 20%,#c44,transparent)}
+.e2{background:linear-gradient(135deg,#8a5a1c,#1d1208 75%)}
+.e3{background:linear-gradient(135deg,#0f4a4a,#0a1514 75%)}
+.e4{background:linear-gradient(135deg,#9a2a3a,#220b10 75%)}
+.e5{background:linear-gradient(135deg,#2a3a7a,#0b0d1c 75%)}
+.ev-body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ev-body h3{font-size:1.25rem;letter-spacing:.04em}
+.ev-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:.8rem}
+.ev-meta span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--muted)}
+.ev-meta b{color:var(--gold-text);font-weight:600}
+.ev-body p{color:var(--muted);font-size:.93rem;flex:1}
+.ev-body .btn{align-self:flex-start;margin-top:6px}
+@media (max-width:980px){.ev-grid{grid-template-columns:repeat(2,1fr)}.ev,.ev:nth-child(n+4){grid-column:span 1}.ev:last-child{grid-column:span 2}}
+@media (max-width:620px){.ev-grid{grid-template-columns:1fr}.ev,.ev:last-child{grid-column:span 1}}
+
+/* Gallery — replace placeholders by setting --photo on each tile, e.g. style="--photo:url('images/food.jpg')" */
+.gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:18px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);cursor:pointer;isolation:isolate}
+.tile:first-child{grid-row:span 2}
+.tile .bg,.tile .photo{position:absolute;inset:0;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.tile .photo{background-image:var(--photo,none);background-size:cover;background-position:center}
+.tile:hover .bg,.tile:hover .photo{transform:scale(1.08)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(0,0,0,.72));z-index:1}
+.tile figcaption{position:absolute;left:24px;bottom:22px;z-index:2;font-family:var(--font-head);font-size:1.5rem;color:#F4EBDD;display:flex;align-items:center;gap:12px}
+.tile figcaption::before{content:"";width:28px;height:1px;background:var(--gold);transition:width .4s}
+.tile:hover figcaption::before{width:54px}
+.g1{background:radial-gradient(circle at 30% 30%,rgba(232,166,74,.9),transparent 45%),radial-gradient(circle at 75% 75%,rgba(123,36,36,.95),transparent 55%),conic-gradient(from 200deg at 60% 50%,#2a1a0c,#5a3510,#2a1a0c)}
+.g2{background:radial-gradient(circle at 70% 30%,rgba(217,164,65,.85),transparent 45%),radial-gradient(circle at 20% 80%,rgba(60,20,70,.9),transparent 55%),linear-gradient(160deg,#1c1208,#3a1f0a)}
+.g3{background:radial-gradient(circle at 25% 25%,rgba(255,200,120,.7),transparent 40%),radial-gradient(circle at 80% 80%,rgba(123,36,36,.9),transparent 55%),linear-gradient(135deg,#1a1210,#2d1a14)}
+@media (max-width:760px){.gal{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:220px}.tile:first-child{grid-row:auto;height:300px}}
+
+/* Blog */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.post{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,box-shadow .4s}
+.post:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.post-vis{height:190px;position:relative;overflow:hidden}
+.post-vis::before{content:"";position:absolute;inset:0;background:inherit;transition:transform .8s}
+.post:hover .post-vis::before{transform:scale(1.1)}
+.b1{background:radial-gradient(circle at 70% 30%,#c0508a55,transparent 50%),linear-gradient(135deg,#3a1030,#0f0a10)}
+.b2{background:radial-gradient(circle at 30% 60%,#D9A44166,transparent 55%),linear-gradient(135deg,#6a3a12,#1a0f08)}
+.b3{background:radial-gradient(circle at 60% 70%,#7B242499,transparent 55%),linear-gradient(135deg,#1c3a3a,#0a1010)}
+.post-body{padding:26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--muted);flex-wrap:wrap}
+.cat{color:var(--gold-text);font-weight:600;letter-spacing:.16em;text-transform:uppercase}
+.post h3{font-size:1.35rem;line-height:1.3}
+.post p{color:var(--muted);font-size:.95rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+@media (max-width:980px){.blog-grid{grid-template-columns:1fr}}
+
+/* Reservation */
+.res-wrap{max-width:820px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:var(--shadow);background-image:radial-gradient(circle at 100% 0,rgba(217,164,65,.12),transparent 40%)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-size:.85rem;font-weight:600;letter-spacing:.04em}
+.req{color:var(--gold-text)}
+input,select,textarea{width:100%;min-height:50px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 16px;transition:border-color .25s,box-shadow .25s;color-scheme:dark}
+[data-theme="light"] input,[data-theme="light"] select,[data-theme="light"] textarea{color-scheme:light}
+textarea{min-height:100px;resize:vertical}
+input::placeholder,textarea::placeholder{color:var(--muted);opacity:.7}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,164,65,.22)}
+[aria-invalid="true"]{border-color:#e0605a!important}
+.err{color:#ef8680;font-size:.82rem;min-height:1.1em}
+[data-theme="light"] .err{color:#b3261e}
+.chip{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--gold);border-radius:14px;padding:10px 16px;background:rgba(217,164,65,.1);font-size:.9rem}
+.chip button{background:none;border:0;cursor:pointer;color:var(--gold-text);font-weight:600;min-height:32px;padding:0 8px}
+.res-wrap .btn{width:100%;margin-top:26px}
+.confirm{margin-top:26px;border:1px solid var(--gold);border-radius:18px;padding:22px;background:rgba(217,164,65,.08)}
+.confirm h3{font-size:1.3rem;margin-bottom:8px;color:var(--gold-text)}
+.confirm p{color:var(--text);margin-bottom:10px}
+.confirm .warn{color:var(--muted);font-size:.88rem}
+.confirm[hidden],.chip[hidden],[hidden]{display:none!important}
+@media (max-width:640px){.form-grid{grid-template-columns:1fr}}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:40px}
+.ccard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:6px;transition:border-color .3s,transform .3s}
+.ccard:hover{border-color:var(--gold);transform:translateY(-4px)}
+.ccard .ico{margin-bottom:10px;width:46px;height:46px;font-size:1.2rem}
+.ccard h3{font-size:1.05rem;color:var(--gold-text);font-family:var(--font-body);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+.ccard p,.ccard a{overflow-wrap:anywhere}
+.ccard a:hover{color:var(--gold-text)}
+.cbtns{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.contact-grid{grid-template-columns:1fr}}
+
+/* Newsletter */
+.news{background:linear-gradient(135deg,rgba(123,36,36,.5),rgba(217,164,65,.14)),var(--bg2);border-block:1px solid var(--line);text-align:center}
+.news h2{font-size:clamp(1.8rem,4.5vw,2.8rem);margin-bottom:12px}
+.news p.lead{color:var(--muted);max-width:560px;margin:0 auto 28px}
+.news-form{display:flex;gap:12px;max-width:540px;margin:0 auto;flex-wrap:wrap}
+.news-form input{flex:1 1 240px;border-radius:999px;padding-inline:22px}
+.news-msg{margin-top:16px;color:var(--gold-text);font-weight:500}
+.demo{margin-top:12px;font-size:.78rem;color:var(--muted)}
+@media (max-width:480px){.news-form .btn{width:100%}}
+
+/* Footer */
+footer{background:var(--bg);padding:70px 0 30px;border-top:1px solid var(--line)}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1fr;gap:36px;margin-bottom:46px}
+.f-grid h4{font-family:var(--font-body);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-text);margin-bottom:16px;font-weight:600}
+.f-grid p,.f-grid li{color:var(--muted);font-size:.93rem;margin-bottom:8px;overflow-wrap:anywhere}
+.f-grid a:hover{color:var(--gold-text)}
+.f-grid .logo{align-items:flex-start;margin-bottom:16px}
+.social{display:flex;gap:10px;margin-top:10px}
+.social a{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold-text);transition:all .25s}
+.social a:hover{background:var(--gold);color:var(--on-gold);border-color:var(--gold)}
+.copy{text-align:center;color:var(--muted);font-size:.85rem;padding-top:26px;border-top:1px solid var(--line)}
+@media (max-width:900px){.f-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.f-grid{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .7a3.5 3.5 0 0 1-1.7-1.7l.7-1-1-2L9 9.5z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></symbol>
+  <symbol id="i-food" viewBox="0 0 24 24"><path d="M6 3v7a2 2 0 0 0 2 2v9M10 3v7a2 2 0 0 1-2 2M8 3v7"/><path d="M17 21V3c-2.5 1.5-3.5 4-3.5 7.5 0 1.5 1 2.5 3.5 2.5"/></symbol>
+  <symbol id="i-drink" viewBox="0 0 24 24"><path d="M4 4h16l-8 9-8-9zM12 13v7M8 20h8"/><path d="M15 2l-3 4"/></symbol>
+  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+</svg>
+
+<!-- SECTION 1: NAVIGATION -->
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" aria-label="SIDRAT CAFÉ"><b>SIDRAT</b><small>CAFÉ</small></a>
+    <nav aria-label="Primary" class="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#events" data-i18n="nav.events">Events</a>
+      <a href="#blog" data-i18n="nav.blog">Blog</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <div class="seg" role="group" data-i18n-aria="aria.lang" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="hi" aria-pressed="false" lang="hi">हिंदी</button>
+      </div>
+      <button type="button" class="icon-btn" id="themeBtn" data-i18n-aria="aria.theme" aria-label="Toggle light and dark mode">
+        <svg class="icon moon"><use href="#i-moon"/></svg><svg class="icon sun"><use href="#i-sun"/></svg>
+      </button>
+      <a href="#reserve" class="btn btn-gold btn-sm" data-i18n="nav.book">Book a Table</a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="mpanel" data-i18n-aria="aria.menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mpanel" id="mpanel" aria-hidden="true">
+  <a class="ml" href="#about" data-i18n="nav.about">About</a>
+  <a class="ml" href="#menu" data-i18n="nav.menu">Menu</a>
+  <a class="ml" href="#events" data-i18n="nav.events">Events</a>
+  <a class="ml" href="#blog" data-i18n="nav.blog">Blog</a>
+  <a class="ml" href="#gallery" data-i18n="nav.gallery">Gallery</a>
+  <a class="ml" href="#contact" data-i18n="nav.contact">Contact</a>
+  <a class="btn btn-gold" href="#reserve" data-i18n="nav.book">Book a Table</a>
+</div>
+
+<main id="main">
+<!-- SECTION 2: HERO -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="blob a"></span><span class="blob b"></span><span class="blob c"></span>
+    <svg class="rings" viewBox="0 0 400 400" fill="none" stroke="currentColor" stroke-width=".5">
+      <circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="150" stroke-dasharray="2 6"/><circle cx="200" cy="200" r="110"/><circle cx="200" cy="200" r="70" stroke-dasharray="1 5"/>
+      <path d="M200 10v380M10 200h380" stroke-opacity=".4"/>
+    </svg>
+  </div>
+  <div class="wrap hero-in">
+    <span class="eyebrow" data-i18n="hero.eyebrow">Café · Bar · Dining · Live Music</span>
+    <h1 id="heroTitle" data-i18n="hero.title">Welcome to Sidrat</h1>
+    <div class="orn" aria-hidden="true"><i></i></div>
+    <p class="tagline" data-i18n="hero.tagline">Where Great Food Meets Good Music &amp; Unforgettable Moments.</p>
+    <p class="hero-sub" data-i18n="hero.sub">Discover exceptional flavours, signature drinks, beautiful ambience, and nights filled with music.</p>
+    <div class="hero-btns">
+      <a href="#reserve" class="btn btn-gold" data-i18n="btn.book">Book a Table</a>
+      <a href="#menu" class="btn btn-ghost" data-i18n="btn.explore">Explore Our Menu</a>
+    </div>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- SECTION 3: QUICK INFO -->
+<section class="info" aria-label="Quick information">
+  <div class="wrap info-grid">
+    <article class="icard reveal">
+      <div class="ico"><svg class="icon"><use href="#i-pin"/></svg></div>
+      <h3 data-i18n="info.find">Find Us</h3>
+      <p data-cfg="address">[ADD CAFE ADDRESS]</p>
+      <a class="link" data-href="maps" target="_blank" rel="noopener"><span data-i18n="info.directions">Get Directions</span><svg class="icon"><use href="#i-arrow"/></svg></a>
+    </article>
+    <article class="icard reveal">
+      <div class="ico"><svg class="icon"><use href="#i-clock"/></svg></div>
+      <h3 data-i18n="info.hours">Opening Hours</h3>
+      <p><strong data-i18n="info.everyday">Every Day</strong><br><span data-i18n="info.time">11 AM – 1 AM</span></p>
+    </article>
+    <article class="icard reveal">
+      <div class="ico"><svg class="icon"><use href="#i-phone"/></svg></div>
+      <h3 data-i18n="info.res">Reservations</h3>
+      <p data-cfg="phone">[ADD PHONE NUMBER]</p>
+      <a class="link" data-href="tel"><span data-i18n="info.call">Call Now</span></a>
+      <a class="link" data-href="wa" target="_blank" rel="noopener"><span data-i18n="info.wa">WhatsApp</span></a>
+    </article>
+  </div>
+</section>
+
+<!-- SECTION 4: STORY -->
+<section id="about" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="story.eyebrow">Our Story</span>
+      <h2 id="storyTitle" data-i18n="story.title">The Story of Sidrat</h2>
+    </div>
+    <div class="story-grid story">
+      <div class="art reveal" role="img" data-i18n-aria="story.art" aria-label="Illustration of a coffee cup, a cocktail glass and music notes">
+        <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#F4EBDD" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="285" cy="110" r="46" fill="#D9A441" fill-opacity=".35" stroke="#D9A441"/>
+          <circle cx="285" cy="110" r="74" stroke="#D9A441" stroke-opacity=".4" stroke-dasharray="2 7"/>
+          <circle cx="285" cy="110" r="104" stroke="#D9A441" stroke-opacity=".2"/>
+          <path d="M70 330h150v50a60 60 0 0 1-60 60h-30a60 60 0 0 1-60-60z" fill="#7B2424" fill-opacity=".55"/>
+          <path d="M220 345h20a28 28 0 0 1 0 56h-26"/>
+          <path d="M60 330h170" stroke="#D9A441"/>
+          <path d="M115 300c-14-18 14-26 0-46M160 300c-14-18 14-26 0-46" stroke-opacity=".6"/>
+          <path d="M270 300h100l-50 62zM320 362v70M290 432h60" fill="#D9A441" fill-opacity=".25" stroke="#D9A441"/>
+          <circle cx="352" cy="288" r="9" fill="#D9A441" stroke="#D9A441"/>
+          <path d="M85 150V70l56-12v80" stroke="#D9A441"/><circle cx="70" cy="152" r="15" fill="#D9A441" fill-opacity=".4" stroke="#D9A441"/><circle cx="126" cy="140" r="15" fill="#D9A441" fill-opacity=".4" stroke="#D9A441"/>
+          <path d="M30 460h340" stroke-opacity=".3"/>
+        </svg>
+      </div>
+      <div class="reveal">
+        <h2 data-i18n="story.h">More Than Just a Café</h2>
+        <p data-i18n="story.p1">Sidrat is a place to slow down and soak it all in. It is where friends reunite over signature drinks, families gather around generously shared plates, and music lovers find an evening worth remembering.</p>
+        <p data-i18n="story.p2">From the first coffee of the day to the last song of the night, every detail is designed to make you feel welcome — warm light, thoughtful service, and a room that hums with good company.</p>
+        <blockquote data-i18n="story.quote">“Good food feeds the soul. Great music makes the moment unforgettable.”</blockquote>
+        <a href="#menu" class="btn btn-ghost" data-i18n="story.btn">Explore More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5: OFFER -->
+<section class="alt" id="offer" aria-labelledby="offerTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="offer.eyebrow">What We Offer</span>
+      <h2 id="offerTitle" data-i18n="offer.title">An Experience for Every Mood</h2>
+    </div>
+    <div class="cards4">
+      <article class="ocard reveal"><div class="ovis v1"><svg class="icon"><use href="#i-food"/></svg></div><div class="obody"><h3 data-i18n="offer.1.t">MULTI-CUISINE</h3><p data-i18n="offer.1.d">Delicious flavours, carefully prepared dishes, and something for every craving.</p></div></article>
+      <article class="ocard reveal"><div class="ovis v2"><svg class="icon"><use href="#i-drink"/></svg></div><div class="obody"><h3 data-i18n="offer.2.t">SIGNATURE DRINKS</h3><p data-i18n="offer.2.d">Refreshing beverages and specially crafted signature drinks.</p></div></article>
+      <article class="ocard reveal"><div class="ovis v3"><svg class="icon"><use href="#i-music"/></svg></div><div class="obody"><h3 data-i18n="offer.3.t">LIVE ENTERTAINMENT</h3><p data-i18n="offer.3.d">Music nights, DJs, acoustic sessions, and unforgettable performances.</p></div></article>
+      <article class="ocard reveal"><div class="ovis v4"><svg class="icon"><use href="#i-spark"/></svg></div><div class="obody"><h3 data-i18n="offer.4.t">COSY AMBIENCE</h3><p data-i18n="offer.4.d">A beautiful atmosphere for dates, friends, celebrations, and relaxed evenings.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: MENU -->
+<section id="menu" aria-labelledby="menuTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="menu.eyebrow">Popular Menu</span>
+      <h2 id="menuTitle" data-i18n="menu.title">A Taste Worth Remembering</h2>
+      <p data-i18n="menu.sub">Explore some of our guest favourites.</p>
+    </div>
+    <div class="tabs" id="menuTabs" role="group" data-i18n-aria="menu.cats" aria-label="Menu categories"></div>
+    <p class="note" data-i18n="menu.note">Sample dishes and prices shown here are placeholders. The café owner can edit them in the MENU data.</p>
+    <ul class="menu-list" id="menuList"></ul>
+    <div class="center"><a class="btn btn-ghost" id="fullMenuBtn" href="#contact" target="_blank" rel="noopener" data-i18n="menu.full">View Full Menu</a></div>
+  </div>
+</section>
+
+<!-- SECTION 7: EVENTS -->
+<section class="alt" id="events" aria-labelledby="evTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="ev.eyebrow">Events &amp; Entertainment</span>
+      <h2 id="evTitle" data-i18n="ev.title">Nights at Sidrat</h2>
+      <p data-i18n="ev.sub">Every evening has a story. Make yours unforgettable.</p>
+    </div>
+    <p class="note" data-i18n="ev.note">Days and timings are placeholders and not a confirmed schedule. Please confirm with the café.</p>
+    <div class="ev-grid" id="evGrid"></div>
+    <div class="center"><a class="btn btn-gold" href="#reserve" data-event="" data-i18n="ev.cta">Reserve Your Spot for Event Night</a></div>
+  </div>
+</section>
+
+<!-- SECTION 8: GALLERY -->
+<section id="gallery" aria-labelledby="galTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="gal.eyebrow">Gallery</span>
+      <h2 id="galTitle" data-i18n="gal.title">A Glimpse of Sidrat</h2>
+      <p data-i18n="gal.note">Placeholder visuals — real photographs coming soon.</p>
+    </div>
+    <div class="gal reveal">
+      <!-- To use a real photo, add:  style="--photo:url('images/your-photo.jpg')"  to the figure -->
+      <figure class="tile"><div class="bg g1"></div><div class="photo"></div><figcaption data-i18n="gal.food">FOOD</figcaption></figure>
+      <figure class="tile"><div class="bg g2"></div><div class="photo"></div><figcaption data-i18n="gal.drinks">SIGNATURE DRINKS</figcaption></figure>
+      <figure class="tile"><div class="bg g3"></div><div class="photo"></div><figcaption data-i18n="gal.amb">AMBIENCE</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 9: BLOG -->
+<section class="alt" id="blog" aria-labelledby="blogTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="blog.eyebrow">Journal</span>
+      <h2 id="blogTitle" data-i18n="blog.title">Stories, Flavours &amp; Moments</h2>
+    </div>
+    <div class="blog-grid">
+      <article class="post reveal"><div class="post-vis b1"></div><div class="post-body"><div class="meta"><span class="cat" data-i18n="blog.c1">Music</span><span data-i18n="blog.date">[Publication date]</span></div><h3 data-i18n="blog.1.t">Live Music Nights at Sidrat</h3><p data-i18n="blog.1.d">From soulful acoustic sets to energetic DJ nights, here is what a music evening at Sidrat feels like — and how to get the best seat.</p><a class="link" href="#blog"><span data-i18n="blog.more">Read More</span><svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="post reveal"><div class="post-vis b2"></div><div class="post-body"><div class="meta"><span class="cat" data-i18n="blog.c2">Food</span><span data-i18n="blog.date">[Publication date]</span></div><h3 data-i18n="blog.2.t">10 Dishes You Must Try at Sidrat</h3><p data-i18n="blog.2.d">A guide to the guest favourites worth ordering on your first visit, and the ones worth coming back for.</p><a class="link" href="#blog"><span data-i18n="blog.more">Read More</span><svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="post reveal"><div class="post-vis b3"></div><div class="post-body"><div class="meta"><span class="cat" data-i18n="blog.c3">Drinks</span><span data-i18n="blog.date">[Publication date]</span></div><h3 data-i18n="blog.3.t">Our Signature Drinks, Explained</h3><p data-i18n="blog.3.d">Meet the drinks behind the bar: what goes into each glass, how it tastes, and what to pair it with.</p><a class="link" href="#blog"><span data-i18n="blog.more">Read More</span><svg class="icon"><use href="#i-arrow"/></svg></a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 10: RESERVATION -->
+<section id="reserve" aria-labelledby="resTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="res.eyebrow">Reservations</span>
+      <h2 id="resTitle" data-i18n="res.title">Make Your Evening Special</h2>
+      <p data-i18n="res.sub">Reserve your table and let us take care of the experience.</p>
+    </div>
+    <div class="res-wrap reveal">
+      <form id="resForm" novalidate>
+        <div class="chip full" id="eventChip" hidden style="margin-bottom:20px"><span><span data-i18n="res.eventfor">Event night:</span> <strong id="eventChipName"></strong></span><button type="button" id="eventClear" data-i18n="res.remove">Remove</button></div>
+        <div class="form-grid">
+          <div class="field"><label for="f-name"><span data-i18n="res.name">Full Name</span> <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" data-i18n-placeholder="res.name.ph" placeholder="Your full name" aria-describedby="e-name" required><span class="err" id="e-name" role="alert"></span></div>
+          <div class="field"><label for="f-phone"><span data-i18n="res.phone">Mobile Number</span> <span class="req" aria-hidden="true">*</span></label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" data-i18n-placeholder="res.phone.ph" placeholder="e.g. 98765 43210" aria-describedby="e-phone" required><span class="err" id="e-phone" role="alert"></span></div>
+          <div class="field"><label for="f-date"><span data-i18n="res.date">Date</span> <span class="req" aria-hidden="true">*</span></label><input id="f-date" name="date" type="date" aria-describedby="e-date" required><span class="err" id="e-date" role="alert"></span></div>
+          <div class="field"><label for="f-time"><span data-i18n="res.time">Preferred Time</span> <span class="req" aria-hidden="true">*</span></label><select id="f-time" name="time" aria-describedby="e-time" required></select><span class="err" id="e-time" role="alert"></span></div>
+          <div class="field"><label for="f-guests"><span data-i18n="res.guests">Number of Guests</span> <span class="req" aria-hidden="true">*</span></label><select id="f-guests" name="guests" aria-describedby="e-guests" required></select><span class="err" id="e-guests" role="alert"></span></div>
+          <div class="field"><label for="f-occ" data-i18n="res.occ">Occasion (optional)</label><select id="f-occ" name="occasion"></select></div>
+          <div class="field full"><label for="f-req" data-i18n="res.req">Special Requests (optional)</label><textarea id="f-req" name="requests" rows="3" data-i18n-placeholder="res.req.ph" placeholder="Seating preference, dietary needs, celebrations…"></textarea></div>
+        </div>
+        <button type="submit" class="btn btn-gold"><svg class="icon"><use href="#i-wa"/></svg><span data-i18n="res.submit">Send Reservation Request on WhatsApp</span></button>
+      </form>
+      <div class="confirm" id="confirm" hidden role="status" tabindex="-1">
+        <h3 data-i18n="res.ok.t">One last step!</h3>
+        <p data-i18n="res.ok.p">We've opened WhatsApp with your details filled in. Please press Send in WhatsApp to submit your request. This is only a reservation request — your table is not confirmed until Sidrat Café replies to confirm.</p>
+        <p class="warn" id="noNumber" hidden data-i18n="res.nonum">The café's WhatsApp number is not configured yet; please choose the café's contact in WhatsApp.</p>
+        <a class="btn btn-ghost btn-sm" id="waAgain" target="_blank" rel="noopener" href="#reserve" style="width:auto;margin-top:6px" data-i18n="res.again">Open WhatsApp again</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 11: CONTACT -->
+<section class="alt" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" data-i18n="contact.eyebrow">Contact</span>
+      <h2 id="contactTitle" data-i18n="contact.title">Come, Say Hello</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-pin"/></svg></div><h3 data-i18n="contact.addr">Address</h3><p data-cfg="address">[ADD CAFE ADDRESS]</p></div>
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-phone"/></svg></div><h3 data-i18n="contact.phone">Phone</h3><a data-href="tel" data-cfg="phone">[ADD PHONE NUMBER]</a></div>
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-wa"/></svg></div><h3>WhatsApp</h3><a data-href="wa" target="_blank" rel="noopener" data-cfg="phone">[ADD PHONE NUMBER]</a></div>
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-clock"/></svg></div><h3 data-i18n="contact.hours">Opening Hours</h3><p data-i18n="contact.hours.v">Every day, 11:00 AM – 1:00 AM</p></div>
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-ig"/></svg></div><h3>Instagram</h3><a data-href="ig" target="_blank" rel="noopener" data-i18n="contact.follow">Follow us</a></div>
+      <div class="ccard reveal"><div class="ico"><svg class="icon"><use href="#i-fb"/></svg></div><h3>Facebook</h3><a data-href="fb" target="_blank" rel="noopener" data-i18n="contact.follow">Follow us</a></div>
+    </div>
+    <div class="cbtns">
+      <a class="btn btn-gold" data-href="maps" target="_blank" rel="noopener"><svg class="icon"><use href="#i-pin"/></svg><span data-i18n="info.directions">Get Directions</span></a>
+      <a class="btn btn-ghost" data-href="wa" target="_blank" rel="noopener"><svg class="icon"><use href="#i-wa"/></svg><span data-i18n="contact.wa">Contact Us on WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 12: NEWSLETTER -->
+<section class="news" id="newsletter" aria-labelledby="newsTitle">
+  <div class="wrap reveal">
+    <h2 id="newsTitle" data-i18n="news.title">Stay Connected with Sidrat</h2>
+    <p class="lead" data-i18n="news.text">Get updates about special events, new dishes, exclusive experiences, and upcoming music nights.</p>
+    <form class="news-form" id="newsForm" novalidate>
+      <label class="sr-only" for="n-email" data-i18n="news.label">Email address</label>
+      <input id="n-email" type="email" autocomplete="email" data-i18n-placeholder="news.ph" placeholder="Your email address" aria-describedby="e-news">
+      <button class="btn btn-gold" type="submit" data-i18n="news.btn">Subscribe</button>
+    </form>
+    <p class="err" id="e-news" role="alert"></p>
+    <p class="news-msg" id="newsMsg" role="status" hidden data-i18n="news.thanks">Thank you! This is a demo form — your email has not been saved or subscribed to any list.</p>
+    <p class="demo" data-i18n="news.demo">Demo form: no mailing list is connected yet.</p>
+  </div>
+</section>
+</main>
+
+<!-- SECTION 13: FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div><a href="#top" class="logo" aria-label="SIDRAT CAFÉ"><b>SIDRAT</b><small>CAFÉ</small></a><p data-i18n="foot.desc">A premium café, bar and live-music destination where great food meets good music.</p>
+        <div class="social"><a data-href="ig" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-ig"/></svg></a><a data-href="fb" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a><a data-href="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-wa"/></svg></a></div></div>
+      <div><h4 data-i18n="foot.links">Quick Links</h4><ul><li><a href="#about" data-i18n="nav.about">About</a></li><li><a href="#menu" data-i18n="nav.menu">Menu</a></li><li><a href="#events" data-i18n="nav.events">Events</a></li><li><a href="#blog" data-i18n="nav.blog">Blog</a></li><li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li><li><a href="#reserve" data-i18n="nav.book">Book a Table</a></li></ul></div>
+      <div><h4 data-i18n="foot.visit">Visit &amp; Contact</h4><p data-cfg="address">[ADD CAFE ADDRESS]</p><p><a data-href="tel" data-cfg="phone">[ADD PHONE NUMBER]</a></p></div>
+      <div><h4 data-i18n="contact.hours">Opening Hours</h4><p data-i18n="contact.hours.v">Every day, 11:00 AM – 1:00 AM</p></div>
+    </div>
+    <p class="copy" data-i18n="foot.copy">© 2026 Sidrat Café. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   EDIT ME — café settings. Leave a value as "[...]" until it is known.
+   whatsappNumber: digits only, with country code, e.g. "919876543210"
+   ===================================================================== */
+const CONFIG = {
+  address:        "[ADD CAFE ADDRESS]",
+  addressHi:      "",                       // optional Hindi address
+  phoneDisplay:   "[ADD PHONE NUMBER]",     // shown on the page
+  whatsappNumber: "",                       // e.g. "919876543210"
+  instagram:      "[ADD INSTAGRAM URL]",
+  facebook:       "[ADD FACEBOOK URL]",
+  mapsUrl:        "[ADD GOOGLE MAPS URL]",
+  fullMenuUrl:    ""                        // optional link to a PDF/menu page
+};
+
+/* EDIT ME — sample menu (placeholders; names/descriptions are translated here) */
+const MENU = [
+  { cat:"starters", price:349, en:{n:"Signature Starter Platter", d:"A shareable platter of house favourites."}, hi:{n:"सिग्नेचर स्टार्टर प्लैटर", d:"घर के पसंदीदा स्वादों का साझा करने योग्य प्लैटर।"} },
+  { cat:"starters", price:249, en:{n:"Crispy Seasonal Bites", d:"Light, golden bites with a house dip."}, hi:{n:"क्रिस्पी सीज़नल बाइट्स", d:"हल्के सुनहरे कुरकुरे बाइट्स, घर की ख़ास डिप के साथ।"} },
+  { cat:"mains", price:449, en:{n:"Chef's Special Main", d:"A hearty plate prepared fresh to order."}, hi:{n:"शेफ़ की ख़ास मेन डिश", d:"ऑर्डर पर ताज़ा तैयार की गई भरपेट डिश।"} },
+  { cat:"mains", price:399, en:{n:"House Pasta", d:"Creamy or tangy sauce, finished with herbs."}, hi:{n:"हाउस पास्ता", d:"क्रीमी या चटपटे सॉस में, ऊपर से हर्ब्स के साथ।"} },
+  { cat:"desserts", price:249, en:{n:"Classic Dessert Plate", d:"A sweet ending to share."}, hi:{n:"क्लासिक डेज़र्ट प्लेट", d:"साथ बाँटने के लिए मीठा अंत।"} },
+  { cat:"desserts", price:279, en:{n:"Warm Chocolate Treat", d:"Rich, warm and indulgent."}, hi:{n:"वार्म चॉकलेट ट्रीट", d:"गहरा, गुनगुना और लाजवाब।"} },
+  { cat:"drinks", price:229, en:{n:"Signature House Cooler", d:"Refreshing, citrus-led and served chilled."}, hi:{n:"सिग्नेचर हाउस कूलर", d:"ताज़गी भरा, खट्टे-मीठे स्वाद वाला, ठंडा परोसा गया।"} },
+  { cat:"drinks", price:179, en:{n:"Café Coffee", d:"Freshly brewed, hot or iced."}, hi:{n:"कैफ़े कॉफ़ी", d:"ताज़ा बनी, गर्म या आइस्ड।"} }
+];
+
+/* EDIT ME — event days/times. Leave "" for "to be announced". Text for each language. */
+const EVENTS = [
+  { id:"dj",       icon:"music", vis:"e1", day:{en:"",hi:""}, time:{en:"",hi:""} },
+  { id:"acoustic", icon:"music", vis:"e2", day:{en:"",hi:""}, time:{en:"",hi:""} },
+  { id:"sufi",     icon:"spark", vis:"e3", day:{en:"",hi:""}, time:{en:"",hi:""} },
+  { id:"bolly",    icon:"music", vis:"e4", day:{en:"",hi:""}, time:{en:"",hi:""} },
+  { id:"mic",      icon:"mic",   vis:"e5", day:{en:"",hi:""}, time:{en:"",hi:""} }
+];
+
+/* =====================================================================
+   TRANSLATIONS — one central object
+   ===================================================================== */
+const T = {
+en:{
+ "meta.title":"SIDRAT CAFÉ — Premium Café, Bar & Live Music",
+ "meta.desc":"SIDRAT CAFÉ — a premium café, bar and multi-cuisine dining destination with signature drinks and live music. Open every day, 11 AM – 1 AM. Reserve your table today.",
+ "skip":"Skip to content",
+ "nav.about":"About","nav.menu":"Menu","nav.events":"Events","nav.blog":"Blog","nav.gallery":"Gallery","nav.contact":"Contact","nav.book":"Book a Table",
+ "aria.lang":"Language","aria.theme":"Toggle light and dark mode","aria.menu":"Open menu","aria.menu.close":"Close menu",
+ "hero.eyebrow":"Café · Bar · Dining · Live Music","hero.title":"Welcome to Sidrat",
+ "hero.tagline":"Where Great Food Meets Good Music & Unforgettable Moments.",
+ "hero.sub":"Discover exceptional flavours, signature drinks, beautiful ambience, and nights filled with music.",
+ "btn.book":"Book a Table","btn.explore":"Explore Our Menu",
+ "info.find":"Find Us","info.directions":"Get Directions","info.hours":"Opening Hours","info.everyday":"Every Day","info.time":"11 AM – 1 AM","info.res":"Reservations","info.call":"Call Now","info.wa":"WhatsApp",
+ "story.eyebrow":"Our Story","story.title":"The Story of Sidrat","story.h":"More Than Just a Café",
+ "story.p1":"Sidrat is a place to slow down and soak it all in. It is where friends reunite over signature drinks, families gather around generously shared plates, and music lovers find an evening worth remembering.",
+ "story.p2":"From the first coffee of the day to the last song of the night, every detail is designed to make you feel welcome — warm light, thoughtful service, and a room that hums with good company.",
+ "story.quote":"“Good food feeds the soul. Great music makes the moment unforgettable.”","story.btn":"Explore More",
+ "story.art":"Illustration of a coffee cup, a cocktail glass and music notes",
+ "offer.eyebrow":"What We Offer","offer.title":"An Experience for Every Mood",
+ "offer.1.t":"MULTI-CUISINE","offer.1.d":"Delicious flavours, carefully prepared dishes, and something for every craving.",
+ "offer.2.t":"SIGNATURE DRINKS","offer.2.d":"Refreshing beverages and specially crafted signature drinks.",
+ "offer.3.t":"LIVE ENTERTAINMENT","offer.3.d":"Music nights, DJs, acoustic sessions, and unforgettable performances.",
+ "offer.4.t":"COSY AMBIENCE","offer.4.d":"A beautiful atmosphere for dates, friends, celebrations, and relaxed evenings.",
+ "menu.eyebrow":"Popular Menu","menu.title":"A Taste Worth Remembering","menu.sub":"Explore some of our guest favourites.",
+ "menu.note":"Sample dishes and prices shown here are placeholders. The café owner can edit them in the MENU data.",
+ "menu.cats":"Menu categories","menu.all":"All","menu.starters":"Starters","menu.mains":"Main Course","menu.desserts":"Desserts","menu.drinks":"Beverages","menu.sample":"Sample","menu.full":"View Full Menu",
+ "ev.eyebrow":"Events & Entertainment","ev.title":"Nights at Sidrat","ev.sub":"Every evening has a story. Make yours unforgettable.",
+ "ev.note":"Days and timings are placeholders and not a confirmed schedule. Please confirm with the café.",
+ "ev.day":"Day","ev.time":"Time","ev.tba":"To be announced","ev.reserve":"Reserve Now","ev.cta":"Reserve Your Spot for Event Night",
+ "ev.dj.n":"DJ NIGHT","ev.dj.d":"High-energy beats and a dance floor that doesn't sit still.",
+ "ev.acoustic.n":"ACOUSTIC EVENING","ev.acoustic.d":"Soft strings and soulful vocals over dinner.",
+ "ev.sufi.n":"SUFI NIGHT","ev.sufi.d":"Soulful qawwali and Sufi melodies for a deeper evening.",
+ "ev.bolly.n":"BOLLYWOOD NIGHT","ev.bolly.d":"Timeless Hindi film hits, sung and played together.",
+ "ev.mic.n":"OPEN MIC","ev.mic.d":"Your stage — sing, play, recite or simply cheer.",
+ "gal.eyebrow":"Gallery","gal.title":"A Glimpse of Sidrat","gal.note":"Placeholder visuals — real photographs coming soon.","gal.food":"FOOD","gal.drinks":"SIGNATURE DRINKS","gal.amb":"AMBIENCE",
+ "blog.eyebrow":"Journal","blog.title":"Stories, Flavours & Moments","blog.date":"[Publication date]","blog.more":"Read More",
+ "blog.c1":"Music","blog.c2":"Food","blog.c3":"Drinks",
+ "blog.1.t":"Live Music Nights at Sidrat","blog.1.d":"From soulful acoustic sets to energetic DJ nights, here is what a music evening at Sidrat feels like — and how to get the best seat.",
+ "blog.2.t":"10 Dishes You Must Try at Sidrat","blog.2.d":"A guide to the guest favourites worth ordering on your first visit, and the ones worth coming back for.",
+ "blog.3.t":"Our Signature Drinks, Explained","blog.3.d":"Meet the drinks behind the bar: what goes into each glass, how it tastes, and what to pair it with.",
+ "res.eyebrow":"Reservations","res.title":"Make Your Evening Special","res.sub":"Reserve your table and let us take care of the experience.",
+ "res.name":"Full Name","res.name.ph":"Your full name","res.phone":"Mobile Number","res.phone.ph":"e.g. 98765 43210",
+ "res.date":"Date","res.time":"Preferred Time","res.time.ph":"Select a time","res.guests":"Number of Guests","res.guests.ph":"Select guests","res.guests.n":"{n} guests","res.guests.1":"1 guest","res.guests.10":"10+ guests",
+ "res.occ":"Occasion (optional)","res.occ.ph":"No specific occasion","res.occ.bday":"Birthday","res.occ.anniv":"Anniversary","res.occ.date":"Date night","res.occ.family":"Family get-together","res.occ.friends":"Friends meet-up","res.occ.corp":"Corporate / team outing","res.occ.other":"Other",
+ "res.req":"Special Requests (optional)","res.req.ph":"Seating preference, dietary needs, celebrations…",
+ "res.submit":"Send Reservation Request on WhatsApp","res.eventfor":"Event night:","res.remove":"Remove",
+ "res.ok.t":"One last step!",
+ "res.ok.p":"We've opened WhatsApp with your details filled in. Please press Send in WhatsApp to submit your request. This is only a reservation request — your table is not confirmed until Sidrat Café replies to confirm.",
+ "res.nonum":"The café's WhatsApp number is not configured yet; please choose the café's contact in WhatsApp.","res.again":"Open WhatsApp again",
+ "err.name":"Please enter your full name.","err.phone.req":"Please enter your mobile number.","err.phone.bad":"Please enter a valid mobile number (e.g. 98765 43210).",
+ "err.date.req":"Please choose a date.","err.date.past":"The date cannot be in the past.","err.time.req":"Please choose a preferred time.","err.time.past":"That time has already passed today. Please pick a later time.",
+ "err.guests":"Please select the number of guests.","err.email":"Please enter a valid email address.",
+ "contact.eyebrow":"Contact","contact.title":"Come, Say Hello","contact.addr":"Address","contact.phone":"Phone","contact.hours":"Opening Hours","contact.hours.v":"Every day, 11:00 AM – 1:00 AM","contact.follow":"Follow us","contact.wa":"Contact Us on WhatsApp",
+ "news.title":"Stay Connected with Sidrat","news.text":"Get updates about special events, new dishes, exclusive experiences, and upcoming music nights.",
+ "news.label":"Email address","news.ph":"Your email address","news.btn":"Subscribe",
+ "news.thanks":"Thank you! This is a demo form — your email has not been saved or subscribed to any list.","news.demo":"Demo form: no mailing list is connected yet.",
+ "foot.desc":"A premium café, bar and live-music destination where great food meets good music.","foot.links":"Quick Links","foot.visit":"Visit & Contact",
+ "foot.copy":"© 2026 Sidrat Café. All Rights Reserved."
+},
+hi:{
+ "meta.title":"सिद्रत कैफ़े — प्रीमियम कैफ़े, बार और लाइव म्यूज़िक",
+ "meta.desc":"सिद्रत कैफ़े — प्रीमियम कैफ़े, बार और मल्टी-क्यूज़ीन डाइनिंग, सिग्नेचर ड्रिंक्स और लाइव म्यूज़िक के साथ। रोज़ सुबह 11 बजे से रात 1 बजे तक खुला। आज ही अपनी टेबल आरक्षित करें।",
+ "skip":"मुख्य सामग्री पर जाएँ",
+ "nav.about":"हमारे बारे में","nav.menu":"मेन्यू","nav.events":"इवेंट्स","nav.blog":"ब्लॉग","nav.gallery":"गैलरी","nav.contact":"संपर्क","nav.book":"टेबल बुक करें",
+ "aria.lang":"भाषा","aria.theme":"लाइट और डार्क मोड बदलें","aria.menu":"मेन्यू खोलें","aria.menu.close":"मेन्यू बंद करें",
+ "hero.eyebrow":"कैफ़े · बार · डाइनिंग · लाइव म्यूज़िक","hero.title":"सिद्रत में आपका स्वागत है",
+ "hero.tagline":"जहाँ बेहतरीन खाना मिलता है अच्छे संगीत और यादगार पलों से।",
+ "hero.sub":"लाजवाब स्वाद, सिग्नेचर ड्रिंक्स, ख़ूबसूरत माहौल और संगीत से सजी रातों का अनुभव कीजिए।",
+ "btn.book":"टेबल बुक करें","btn.explore":"हमारा मेन्यू देखें",
+ "info.find":"हमें ढूँढें","info.directions":"रास्ता देखें","info.hours":"खुलने का समय","info.everyday":"प्रतिदिन","info.time":"सुबह 11 बजे – रात 1 बजे","info.res":"टेबल आरक्षण","info.call":"अभी कॉल करें","info.wa":"व्हाट्सऐप",
+ "story.eyebrow":"हमारी कहानी","story.title":"सिद्रत की कहानी","story.h":"सिर्फ़ एक कैफ़े से कहीं बढ़कर",
+ "story.p1":"सिद्रत वह जगह है जहाँ आप सुकून से रुककर हर पल का आनंद ले सकते हैं। यहाँ दोस्त अपने पसंदीदा ड्रिंक्स के साथ मिलते हैं, परिवार साथ बैठकर स्वादिष्ट खाने का लुत्फ़ उठाते हैं, और संगीत प्रेमियों को मिलती है एक यादगार शाम।",
+ "story.p2":"दिन की पहली कॉफ़ी से लेकर रात के आख़िरी गीत तक, हर चीज़ इस तरह सजाई गई है कि आप अपनापन महसूस करें — गुनगुनी रोशनी, आत्मीय सेवा और अच्छे साथ से गूँजता माहौल।",
+ "story.quote":"“अच्छा खाना आत्मा को तृप्त करता है, और शानदार संगीत हर पल को यादगार बना देता है।”","story.btn":"और जानें",
+ "story.art":"कॉफ़ी कप, कॉकटेल ग्लास और संगीत के सुरों का चित्र",
+ "offer.eyebrow":"हम क्या देते हैं","offer.title":"हर मूड के लिए एक अनुभव",
+ "offer.1.t":"मल्टी-क्यूज़ीन","offer.1.d":"लज़ीज़ स्वाद, सलीके से तैयार किए गए व्यंजन, और हर चाहत के लिए कुछ ख़ास।",
+ "offer.2.t":"सिग्नेचर ड्रिंक्स","offer.2.d":"ताज़गी भरे पेय और ख़ास तौर पर तैयार किए गए सिग्नेचर ड्रिंक्स।",
+ "offer.3.t":"लाइव मनोरंजन","offer.3.d":"म्यूज़िक नाइट्स, डीजे, एकॉस्टिक सेशन और यादगार प्रस्तुतियाँ।",
+ "offer.4.t":"आरामदायक माहौल","offer.4.d":"डेट, दोस्तों की मुलाक़ात, जश्न और सुकून भरी शामों के लिए ख़ूबसूरत माहौल।",
+ "menu.eyebrow":"लोकप्रिय मेन्यू","menu.title":"एक यादगार स्वाद","menu.sub":"हमारे मेहमानों के कुछ पसंदीदा व्यंजन देखें।",
+ "menu.note":"यहाँ दिखाए गए व्यंजन और कीमतें केवल नमूना हैं। कैफ़े मालिक इन्हें बाद में बदल सकते हैं।",
+ "menu.cats":"मेन्यू की श्रेणियाँ","menu.all":"सभी","menu.starters":"स्टार्टर्स","menu.mains":"मेन कोर्स","menu.desserts":"मिठाइयाँ","menu.drinks":"पेय","menu.sample":"नमूना","menu.full":"पूरा मेन्यू देखें",
+ "ev.eyebrow":"इवेंट्स और मनोरंजन","ev.title":"सिद्रत की रातें","ev.sub":"हर शाम की एक कहानी होती है। अपनी शाम को यादगार बनाइए।",
+ "ev.note":"दिन और समय केवल नमूना हैं, पक्का कार्यक्रम नहीं। कृपया कैफ़े से पुष्टि कर लें।",
+ "ev.day":"दिन","ev.time":"समय","ev.tba":"जल्द घोषित होगा","ev.reserve":"अभी आरक्षित करें","ev.cta":"इवेंट नाइट के लिए अपनी जगह आरक्षित करें",
+ "ev.dj.n":"डीजे नाइट","ev.dj.d":"ज़ोरदार बीट्स और ऐसा डांस फ़्लोर जो थमता नहीं।",
+ "ev.acoustic.n":"एकॉस्टिक शाम","ev.acoustic.d":"खाने के साथ सुरीली धुनें और दिल छू लेने वाली आवाज़ें।",
+ "ev.sufi.n":"सूफ़ी नाइट","ev.sufi.d":"रूहानी क़व्वाली और सूफ़ी धुनों से सजी गहरी शाम।",
+ "ev.bolly.n":"बॉलीवुड नाइट","ev.bolly.d":"हिंदी फ़िल्मों के सदाबहार गाने — सब साथ गाएँ और झूमें।",
+ "ev.mic.n":"ओपन माइक","ev.mic.d":"मंच आपका — गाइए, बजाइए, सुनाइए या बस तालियाँ बजाइए।",
+ "gal.eyebrow":"गैलरी","gal.title":"सिद्रत की एक झलक","gal.note":"फ़िलहाल नमूना चित्र — असली तस्वीरें जल्द आएँगी।","gal.food":"खाना","gal.drinks":"सिग्नेचर ड्रिंक्स","gal.amb":"माहौल",
+ "blog.eyebrow":"जर्नल","blog.title":"कहानियाँ, स्वाद और यादगार पल","blog.date":"[प्रकाशन तिथि]","blog.more":"और पढ़ें",
+ "blog.c1":"संगीत","blog.c2":"खान-पान","blog.c3":"ड्रिंक्स",
+ "blog.1.t":"सिद्रत की लाइव म्यूज़िक नाइट्स","blog.1.d":"सुरीले एकॉस्टिक सेट से लेकर जोशीली डीजे नाइट तक — जानिए सिद्रत की संगीत भरी शाम कैसी होती है और सबसे अच्छी सीट कैसे पाएँ।",
+ "blog.2.t":"सिद्रत के 10 व्यंजन जो आपको ज़रूर चखने चाहिए","blog.2.d":"मेहमानों के पसंदीदा व्यंजनों की गाइड — जो पहली बार में ज़रूर मँगवाने चाहिए और जिनके लिए आप बार-बार आएँगे।",
+ "blog.3.t":"हमारे सिग्नेचर ड्रिंक्स की कहानी","blog.3.d":"बार के पीछे के ड्रिंक्स से मिलिए: हर गिलास में क्या है, स्वाद कैसा है और किसके साथ पीना सबसे अच्छा लगता है।",
+ "res.eyebrow":"आरक्षण","res.title":"अपनी शाम को ख़ास बनाइए","res.sub":"अपनी टेबल आरक्षित कीजिए, बाक़ी अनुभव की ज़िम्मेदारी हमारी।",
+ "res.name":"पूरा नाम","res.name.ph":"आपका पूरा नाम","res.phone":"मोबाइल नंबर","res.phone.ph":"जैसे 98765 43210",
+ "res.date":"तारीख़","res.time":"पसंदीदा समय","res.time.ph":"समय चुनें","res.guests":"मेहमानों की संख्या","res.guests.ph":"मेहमान चुनें","res.guests.n":"{n} मेहमान","res.guests.1":"1 मेहमान","res.guests.10":"10 से अधिक मेहमान",
+ "res.occ":"अवसर (वैकल्पिक)","res.occ.ph":"कोई विशेष अवसर नहीं","res.occ.bday":"जन्मदिन","res.occ.anniv":"सालगिरह","res.occ.date":"डेट नाइट","res.occ.family":"पारिवारिक मिलन","res.occ.friends":"दोस्तों की मुलाक़ात","res.occ.corp":"ऑफ़िस / टीम आउटिंग","res.occ.other":"अन्य",
+ "res.req":"विशेष अनुरोध (वैकल्पिक)","res.req.ph":"बैठने की पसंद, खान-पान संबंधी ज़रूरतें, जश्न…",
+ "res.submit":"व्हाट्सऐप पर आरक्षण अनुरोध भेजें","res.eventfor":"इवेंट नाइट:","res.remove":"हटाएँ",
+ "res.ok.t":"बस एक आख़िरी क़दम!",
+ "res.ok.p":"हमने आपकी जानकारी के साथ व्हाट्सऐप खोल दिया है। अपना अनुरोध भेजने के लिए कृपया व्हाट्सऐप में 'Send' दबाएँ। यह केवल आरक्षण का अनुरोध है — जब तक सिद्रत कैफ़े जवाब देकर पुष्टि नहीं करता, आपकी टेबल पक्की नहीं मानी जाएगी।",
+ "res.nonum":"कैफ़े का व्हाट्सऐप नंबर अभी सेट नहीं है; कृपया व्हाट्सऐप में कैफ़े का संपर्क चुनें।","res.again":"व्हाट्सऐप फिर खोलें",
+ "err.name":"कृपया अपना पूरा नाम लिखें।","err.phone.req":"कृपया अपना मोबाइल नंबर लिखें।","err.phone.bad":"कृपया सही मोबाइल नंबर लिखें (जैसे 98765 43210)।",
+ "err.date.req":"कृपया तारीख़ चुनें।","err.date.past":"तारीख़ बीती हुई नहीं हो सकती।","err.time.req":"कृपया पसंदीदा समय चुनें।","err.time.past":"आज के लिए यह समय बीत चुका है। कृपया बाद का समय चुनें।",
+ "err.guests":"कृपया मेहमानों की संख्या चुनें।","err.email":"कृपया सही ईमेल पता लिखें।",
+ "contact.eyebrow":"संपर्क","contact.title":"आइए, नमस्ते कहिए","contact.addr":"पता","contact.phone":"फ़ोन","contact.hours":"खुलने का समय","contact.hours.v":"प्रतिदिन, सुबह 11:00 बजे – रात 1:00 बजे","contact.follow":"हमें फ़ॉलो करें","contact.wa":"व्हाट्सऐप पर संपर्क करें",
+ "news.title":"सिद्रत से जुड़े रहिए","news.text":"विशेष इवेंट्स, नए व्यंजनों, ख़ास अनुभवों और आने वाली म्यूज़िक नाइट्स की जानकारी पाइए।",
+ "news.label":"ईमेल पता","news.ph":"आपका ईमेल पता","news.btn":"सब्सक्राइब करें",
+ "news.thanks":"धन्यवाद! यह केवल डेमो फ़ॉर्म है — आपका ईमेल न तो सेव हुआ है और न ही किसी सूची में जोड़ा गया है।","news.demo":"डेमो फ़ॉर्म: अभी कोई मेलिंग लिस्ट जुड़ी नहीं है।",
+ "foot.desc":"एक प्रीमियम कैफ़े, बार और लाइव म्यूज़िक डेस्टिनेशन, जहाँ बेहतरीन खाना मिलता है अच्छे संगीत से।","foot.links":"त्वरित लिंक","foot.visit":"मिलिए और संपर्क कीजिए",
+ "foot.copy":"© 2026 सिद्रत कैफ़े। सर्वाधिकार सुरक्षित।"
+}
+};
+
+/* =====================================================================
+   APP
+   ===================================================================== */
+const $  = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => Array.from(r.querySelectorAll(s));
+const state = { lang:"en", cat:"all", event:"", errors:{}, newsErr:"", submitted:false };
+
+function t(key, lang){ lang = lang || state.lang; return (T[lang] && T[lang][key]) || T.en[key] || key; }
+const isSet = v => !!v && !/^\s*\[/.test(v);
+
+/* ---------- links from CONFIG ---------- */
+const waDigits = () => (CONFIG.whatsappNumber || "").replace(/\D/g, "");
+function waUrl(text){
+  const n = waDigits();
+  return "https://wa.me/" + n + (text ? "?text=" + encodeURIComponent(text) : "");
+}
+function mapsUrl(){
+  return isSet(CONFIG.mapsUrl) ? CONFIG.mapsUrl : "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Sidrat Café" + (isSet(CONFIG.address) ? " " + CONFIG.address : ""));
+}
+function applyConfig(){
+  const hrefs = {
+    maps: mapsUrl(),
+    wa: waUrl("Hello Sidrat Café!"),
+    tel: waDigits() ? "tel:+" + waDigits() : "#reserve",
+    ig: isSet(CONFIG.instagram) ? CONFIG.instagram : "#contact",
+    fb: isSet(CONFIG.facebook) ? CONFIG.facebook : "#contact"
+  };
+  $$("[data-href]").forEach(a => {
+    a.setAttribute("href", hrefs[a.dataset.href] || "#");
+    if (a.getAttribute("href").charAt(0) === "#") { a.removeAttribute("target"); }
+  });
+  const fm = $("#fullMenuBtn");
+  if (isSet(CONFIG.fullMenuUrl)) fm.href = CONFIG.fullMenuUrl;
+  else fm.href = waUrl("Hello Sidrat Café! Could you please share your full menu?");
+  $$("[data-cfg]").forEach(el => {
+    if (el.dataset.cfg === "phone") el.textContent = CONFIG.phoneDisplay;
+    if (el.dataset.cfg === "address") el.textContent = (state.lang === "hi" && CONFIG.addressHi) ? CONFIG.addressHi : CONFIG.address;
+  });
+}
+
+/* ---------- i18n ---------- */
+function applyLang(lang, persist){
+  if (!T[lang]) lang = "en";
+  state.lang = lang;
+  document.documentElement.lang = lang;
+  document.title = t("meta.title");
+  const md = $('meta[name="description"]'); if (md) md.content = t("meta.desc");
+  $$("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+  $$("[data-i18n-placeholder]").forEach(el => { el.placeholder = t(el.dataset.i18nPlaceholder); });
+  $$("[data-i18n-aria]").forEach(el => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+  $$(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  syncBurgerLabel();
+  applyConfig();
+  renderMenu(); renderEvents(); buildSelects(); renderEventChip(); renderErrors(); renderNewsErr();
+  if (persist !== false) { try { localStorage.setItem("sidrat-lang", lang); } catch(e){} }
+}
+
+/* ---------- theme ---------- */
+function applyTheme(th, persist){
+  th = th === "light" ? "light" : "dark";
+  document.documentElement.setAttribute("data-theme", th);
+  const m = $('meta[name="theme-color"]'); if (m) m.content = th === "light" ? "#FBF7F0" : "#0E0E0E";
+  if (persist !== false) { try { localStorage.setItem("sidrat-theme", th); } catch(e){} }
+}
+
+/* ---------- menu ---------- */
+function renderMenu(){
+  const cats = ["all","starters","mains","desserts","drinks"];
+  const tabs = $("#menuTabs");
+  tabs.innerHTML = cats.map(c => '<button type="button" class="tab" data-cat="'+c+'" aria-pressed="'+(state.cat===c)+'">'+t("menu."+c)+'</button>').join("");
+  const items = MENU.filter(m => state.cat === "all" || m.cat === state.cat);
+  $("#menuList").innerHTML = items.map(m => {
+    const L = m[state.lang] || m.en;
+    return '<li class="dish"><div class="dish-top"><h4>'+esc(L.n)+'</h4><span class="dots" aria-hidden="true"></span><span class="price">₹'+m.price+'</span></div><p>'+esc(L.d)+'</p><span class="tag">'+t("menu."+m.cat)+' · '+t("menu.sample")+'</span></li>';
+  }).join("");
+}
+function esc(s){ return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+/* ---------- events ---------- */
+function renderEvents(){
+  $("#evGrid").innerHTML = EVENTS.map(e => {
+    const day = e.day[state.lang] || t("ev.tba"), time = e.time[state.lang] || t("ev.tba");
+    return '<article class="ev reveal in"><div class="ev-vis '+e.vis+'"><svg class="icon" aria-hidden="true"><use href="#i-'+e.icon+'"/></svg></div><div class="ev-body"><h3>'+t("ev."+e.id+".n")+'</h3><div class="ev-meta"><span><b>'+t("ev.day")+':</b> '+esc(day)+'</span><span><b>'+t("ev.time")+':</b> '+esc(time)+'</span></div><p>'+t("ev."+e.id+".d")+'</p><a href="#reserve" class="btn btn-ghost btn-sm" data-event="'+e.id+'">'+t("ev.reserve")+'</a></div></article>';
+  }).join("");
+}
+function renderEventChip(){
+  const chip = $("#eventChip");
+  chip.hidden = !state.event;
+  if (state.event) $("#eventChipName").textContent = t("ev."+state.event+".n");
+}
+
+/* ---------- reservation ---------- */
+const TIME_SLOTS = (() => { const a=[]; for (let m=11*60; m<=24*60+30; m+=30){ const h=Math.floor(m/60)%24, mm=m%60; a.push((h<10?"0":"")+h+":"+(mm?"30":"00")); } return a; })();
+function fmtTime(v){
+  const [h,m] = v.split(":").map(Number);
+  const ap = h >= 12 && h < 24 ? "PM" : "AM", h12 = h % 12 === 0 ? 12 : h % 12;
+  return h12 + ":" + (m<10?"0":"") + m + " " + ap + (h===0 && m===0 ? " (midnight)" : "");
+}
+function buildSelects(){
+  const tsel = $("#f-time"), gsel = $("#f-guests"), osel = $("#f-occ");
+  const tv = tsel.value, gv = gsel.value, ov = osel.value;
+  tsel.innerHTML = '<option value="">'+t("res.time.ph")+'</option>' + TIME_SLOTS.map(s => '<option value="'+s+'">'+fmtTime(s)+'</option>').join("");
+  let g = '<option value="">'+t("res.guests.ph")+'</option>';
+  for (let i=1;i<=9;i++) g += '<option value="'+i+'">'+(i===1?t("res.guests.1"):t("res.guests.n").replace("{n}",i))+'</option>';
+  g += '<option value="10+">'+t("res.guests.10")+'</option>';
+  gsel.innerHTML = g;
+  const occ = ["bday","anniv","date","family","friends","corp","other"];
+  osel.innerHTML = '<option value="">'+t("res.occ.ph")+'</option>' + occ.map(o => '<option value="'+o+'">'+t("res.occ."+o)+'</option>').join("");
+  tsel.value = tv; gsel.value = gv; osel.value = ov;
+}
+function todayStr(d){ d = d || new Date(); const p = n => (n<10?"0":"")+n; return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate()); }
+function slotMinutes(v){ const [h,m]=v.split(":").map(Number); return (h < 11 ? h+24 : h)*60+m; }
+
+/* Pure validation: returns {field: errorKey}. `now` injectable for testing. */
+function validateReservation(v, now){
+  now = now || new Date();
+  const e = {};
+  if (!v.name || v.name.trim().length < 2) e.name = "err.name";
+  const raw = (v.phone || "").trim();
+  if (!raw) e.phone = "err.phone.req";
+  else if (!isValidPhone(raw)) e.phone = "err.phone.bad";
+  if (!v.date) e.date = "err.date.req";
+  else if (v.date < todayStr(now)) e.date = "err.date.past";
+  if (!v.time) e.time = "err.time.req";
+  else if (v.date === todayStr(now) && slotMinutes(v.time) <= now.getHours()*60 + now.getMinutes()) e.time = "err.time.past";
+  if (!v.guests) e.guests = "err.guests";
+  return e;
+}
+function isValidPhone(raw){
+  const s = raw.replace(/[\s\-().]/g, "");
+  if (!/^\+?\d+$/.test(s)) return false;
+  if (/^(\+?91|0)?[6-9]\d{9}$/.test(s)) return true;      // Indian mobile
+  return /^\+\d{10,14}$/.test(s);                          // international
+}
+function fmtDate(ds){
+  const [y,m,d] = ds.split("-").map(Number);
+  return new Date(y, m-1, d).toLocaleDateString("en-IN", { weekday:"short", day:"numeric", month:"short", year:"numeric" });
+}
+/* Builds the (English) WhatsApp message for the café staff */
+function buildMessage(v){
+  const occ = v.occasion ? T.en["res.occ."+v.occasion] : "";
+  const guests = v.guests === "10+" ? "10+" : v.guests;
+  const lines = [
+    "*Table Reservation Request — SIDRAT CAFÉ*", "",
+    "*Name:* " + v.name.trim(),
+    "*Mobile:* " + v.phone.trim(),
+    "*Date:* " + fmtDate(v.date),
+    "*Time:* " + fmtTime(v.time),
+    "*Guests:* " + guests
+  ];
+  if (occ) lines.push("*Occasion:* " + occ);
+  if (v.event) lines.push("*Event night:* " + T.en["ev."+v.event+".n"]);
+  if (v.requests && v.requests.trim()) lines.push("*Special requests:* " + v.requests.trim());
+  lines.push("", "Please confirm availability. Thank you!");
+  return lines.join("\n");
+}
+function buildWhatsAppUrl(v){ return waUrl(buildMessage(v)); }
+
+function readForm(){
+  return { name:$("#f-name").value, phone:$("#f-phone").value, date:$("#f-date").value, time:$("#f-time").value,
+           guests:$("#f-guests").value, occasion:$("#f-occ").value, requests:$("#f-req").value, event:state.event };
+}
+const FIELDS = ["name","phone","date","time","guests"];
+function renderErrors(){
+  FIELDS.forEach(f => {
+    const el = $("#f-"+f), msg = $("#e-"+f), k = state.errors[f];
+    msg.textContent = k ? t(k) : "";
+    if (k) el.setAttribute("aria-invalid","true"); else el.removeAttribute("aria-invalid");
+  });
+}
+function renderNewsErr(){ $("#e-news").textContent = state.newsErr ? t(state.newsErr) : ""; if (state.newsErr) $("#n-email").setAttribute("aria-invalid","true"); else $("#n-email").removeAttribute("aria-invalid"); }
+
+function onSubmit(ev){
+  ev.preventDefault();
+  const v = readForm();
+  state.errors = validateReservation(v);
+  renderErrors();
+  const first = FIELDS.find(f => state.errors[f]);
+  if (first) { $("#f-"+first).focus(); $("#confirm").hidden = true; return; }
+  const url = buildWhatsAppUrl(v);
+  $("#waAgain").href = url;
+  $("#noNumber").hidden = !!waDigits();
+  $("#confirm").hidden = false;
+  $("#confirm").focus({ preventScroll:true });
+  $("#confirm").scrollIntoView({ behavior:"smooth", block:"center" });
+  window.open(url, "_blank", "noopener");
+}
+function onNews(ev){
+  ev.preventDefault();
+  const v = $("#n-email").value.trim();
+  const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  state.newsErr = ok ? "" : "err.email";
+  renderNewsErr();
+  $("#newsMsg").hidden = !ok;
+  if (!ok) $("#n-email").focus(); else $("#n-email").value = "";
+}
+
+/* ---------- mobile menu ---------- */
+const burger = $("#burger"), mpanel = $("#mpanel");
+function syncBurgerLabel(){ burger.setAttribute("aria-label", t(burger.getAttribute("aria-expanded")==="true" ? "aria.menu.close" : "aria.menu")); }
+function setMenu(open){
+  burger.setAttribute("aria-expanded", String(open));
+  mpanel.classList.toggle("open", open);
+  mpanel.setAttribute("aria-hidden", String(!open));
+  document.body.classList.toggle("no-scroll", open);
+  $("#nav").classList.toggle("solid", open || window.scrollY > 30);
+  syncBurgerLabel();
+}
+
+/* ---------- init ---------- */
+function init(){
+  let lang = "en"; try { lang = localStorage.getItem("sidrat-lang") || "en"; } catch(e){}
+  let th = document.documentElement.getAttribute("data-theme");
+  $("#f-date").min = todayStr();
+  applyTheme(th, false);
+  applyLang(lang, false);
+
+  $$(".seg button").forEach(b => b.addEventListener("click", () => applyLang(b.dataset.lang)));
+  $("#themeBtn").addEventListener("click", () => applyTheme(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light"));
+  burger.addEventListener("click", () => setMenu(burger.getAttribute("aria-expanded") !== "true"));
+  mpanel.addEventListener("click", e => { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && mpanel.classList.contains("open")) { setMenu(false); burger.focus(); } });
+  window.addEventListener("resize", () => { if (window.innerWidth > 960 && mpanel.classList.contains("open")) setMenu(false); });
+
+  const nav = $("#nav");
+  const onScroll = () => nav.classList.toggle("solid", window.scrollY > 30 || mpanel.classList.contains("open"));
+  window.addEventListener("scroll", onScroll, { passive:true }); onScroll();
+
+  $("#menuTabs").addEventListener("click", e => { const b = e.target.closest(".tab"); if (b){ state.cat = b.dataset.cat; renderMenu(); $('.tab[aria-pressed="true"]').focus(); } });
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-event]");
+    if (a) { state.event = a.dataset.event; renderEventChip(); }
+  });
+  $("#eventClear").addEventListener("click", () => { state.event = ""; renderEventChip(); });
+
+  $("#resForm").addEventListener("submit", onSubmit);
+  FIELDS.forEach(f => { const el = $("#f-"+f); el.addEventListener("change", () => { if (state.errors[f]) { state.errors = validateReservation(readForm()); renderErrors(); } }); });
+  $("#f-phone").addEventListener("blur", () => { if ($("#f-phone").value.trim()) { state.errors = Object.assign({}, state.errors, { phone: validateReservation(readForm()).phone }); if (!state.errors.phone) delete state.errors.phone; renderErrors(); } });
+  $("#newsForm").addEventListener("submit", onNews);
+
+  /* reveal on scroll + scroll-spy */
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }), { threshold:.12 });
+    $$(".reveal").forEach(el => io.observe(el));
+    const links = $$(".nav-links a");
+    const spy = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) links.forEach(l => l.classList.toggle("active", l.getAttribute("href") === "#"+en.target.id)); }), { rootMargin:"-45% 0px -50% 0px" });
+    ["about","menu","events","blog","gallery","contact"].forEach(id => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  } else { $$(".reveal").forEach(el => el.classList.add("in")); }
+}
+init();
+window.__sidrat = { T, CONFIG, state, applyLang, applyTheme, validateReservation, buildMessage, buildWhatsAppUrl, isValidPhone };
+</script>
+</body>
+</html>
